@@ -15,6 +15,25 @@ type Project = {
 
 const asset = (file: string) => `${import.meta.env.BASE_URL}${file}`;
 
+const projectLinks: Record<string, { label: string; href: string }[]> = {
+  tsugi: [
+    { label: 'Try live demo', href: 'https://gegendo.github.io/tsugi-demo/' },
+  ],
+  amdocs: [
+    { label: 'Telco Sense prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=2301-2722&p=f&t=gw2d0MX5K601Wjjt-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2301%3A1432' },
+    { label: 'PN360 prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=2705-2440&starting-point-node-id=1072%3A419&scaling=contain&content-scaling=fixed&t=zubseH98bHRKjBlL-1' },
+  ],
+  baroe: [
+    { label: 'BAROE prototype', href: 'https://www.figma.com/proto/UX7zKM7aS1d2M46I8GqeEw/INSPACE-2024?t=N6JYbME5Zk0YqQLQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=370-2894&starting-point-node-id=370%3A3243' },
+  ],
+  'mss-web': [
+    { label: 'Website UI prototype', href: 'https://www.figma.com/proto/Kuns1SLW0ejhlK0mbwvng7/pitch-deck-mss?t=MtxIUBQZIkOOiEes-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&node-id=6-101' },
+  ],
+  'mss-social': [
+    { label: 'Instagram', href: 'https://www.instagram.com/mitrasamudrasejati.id/' },
+    { label: 'YouTube', href: 'https://www.youtube.com/@mitrasamudrasejati' },
+  ],
+};
 const projects: Project[] = [
   {
     id: 'tsugi', number: '01', title: 'TSUGI', subtitle: 'Factory intelligence, made accessible.',
@@ -275,7 +294,7 @@ function App() {
         <motion.div className="project-modal" role="dialog" aria-modal="true" aria-label={`${selected.title} project details`} initial={{ opacity: 0, y: 24, scale: .985 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 18, scale: .985 }} transition={{ duration: .25 }}>
           <div className="modal-top"><span>{selected.number} / PROJECT NOTES</span><button aria-label="Close project details" onClick={() => setSelected(null)}><X size={20}/></button></div>
           <div className="modal-scroll"><div className="modal-image"><img src={selected.image} alt={selected.imageAlt}/></div><div className="modal-title-row"><div><span className="section-kicker">{selected.category} · {selected.year}</span><h2>{selected.title}</h2><p>{selected.subtitle}</p></div><span className="role-pill">{selected.role}</span></div><div className="modal-summary">{selected.summary}</div><div className="modal-detail-grid"><div><span className="detail-label">THE CONTEXT</span><p>{selected.challenge}</p></div><div><span className="detail-label">MY CONTRIBUTION</span><ul>{selected.contribution.map((line) => <li key={line}>{line}</li>)}</ul></div></div><div className="deliverables"><span className="detail-label">SCOPE & OUTPUTS</span><div>{selected.deliverables.map((item) => <span key={item}>{item}</span>)}</div></div>{selected.notes && <div className="project-note"><ShieldCheck size={17}/><p>{selected.notes}</p></div>}<div className="modal-tags">{selected.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div>
-          <div className="modal-bottom"><button onClick={() => setSelected(null)}><ArrowLeft size={15}/> Back to projects</button>{selected.id === 'tsugi' && <a href="https://gegendo.github.io/tsugi-demo/" target="_blank" rel="noopener noreferrer">Try live demo <ArrowUpRight size={15}/></a>}<a href={`mailto:${email}?subject=${encodeURIComponent(`Question about ${selected.title}`)}`}>Discuss this project <Mail size={15}/></a></div>
+          {projectLinks[selected.id] && <div className="modal-links"><span>LINKS</span>{projectLinks[selected.id].map((l) => <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer">{l.label} <ExternalLink size={13}/></a>)}</div>}<div className="modal-bottom"><button onClick={() => setSelected(null)}><ArrowLeft size={15}/> Back to projects</button><a href={`mailto:${email}?subject=${encodeURIComponent(`Question about ${selected.title}`)}`}>Discuss this project <Mail size={15}/></a></div>
         </motion.div>
       </motion.div>}</AnimatePresence>
     </div>
