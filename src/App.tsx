@@ -20,11 +20,11 @@ const projectLinks: Record<string, { label: string; href: string }[]> = {
     { label: 'Try live demo', href: 'https://gegendo.github.io/tsugi-demo/' },
   ],
   amdocs: [
-    { label: 'Telco Sense prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=2301-2722&p=f&t=gw2d0MX5K601Wjjt-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2301%3A1432' },
-    { label: 'PN360 prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=2705-2440&starting-point-node-id=1072%3A419&scaling=contain&content-scaling=fixed&t=zubseH98bHRKjBlL-1' },
+    { label: 'Telco Sense prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=2301-1432&p=f&t=gw2d0MX5K601Wjjt-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2301%3A1432' },
+    { label: 'PN360 prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=1072-419&starting-point-node-id=1072%3A419&scaling=contain&content-scaling=fixed&t=zubseH98bHRKjBlL-1' },
   ],
   baroe: [
-    { label: 'BAROE prototype', href: 'https://www.figma.com/proto/UX7zKM7aS1d2M46I8GqeEw/INSPACE-2024?t=N6JYbME5Zk0YqQLQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=370-2894&starting-point-node-id=370%3A3243' },
+    { label: 'BAROE prototype', href: 'https://www.figma.com/proto/UX7zKM7aS1d2M46I8GqeEw/INSPACE-2024?t=N6JYbME5Zk0YqQLQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=370-3243&starting-point-node-id=370%3A3243' },
   ],
   'mss-web': [
     { label: 'Website UI prototype', href: 'https://www.figma.com/proto/Kuns1SLW0ejhlK0mbwvng7/pitch-deck-mss?t=MtxIUBQZIkOOiEes-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&node-id=6-101' },
