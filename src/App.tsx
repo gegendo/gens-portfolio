@@ -41,7 +41,7 @@ const projects: Project[] = [
   {
     id: 'tsugi', number: '01', title: 'TSUGI', subtitle: 'Factory intelligence, made accessible.',
     category: 'AI · Full-stack development', year: '2026 — Present', role: 'Full-Stack Developer & AI Implementation',
-    image: asset('images/tsugi-sanitized.svg'), imageAlt: 'Sanitized conceptual dashboard illustration for TSUGI', featured: true,
+    image: asset('images/covers/cover-tsugi.svg'), imageAlt: 'Sanitized conceptual dashboard illustration for TSUGI', featured: true,
     summary: 'An internal factory intelligence platform that brings operational information into one place and makes it easier for teams to retrieve and understand through AI-assisted workflows.',
     challenge: 'Operational information was spread across datasets and business functions. The opportunity was to make relevant factory information easier to access without asking teams to navigate multiple sources manually.',
     contribution: [
@@ -57,7 +57,7 @@ const projects: Project[] = [
   {
     id: 'healthcare', number: '02', title: 'Healthcare Consulting Platform', subtitle: 'A digital experience for healthcare advisory services.',
     category: 'Collaborative project · Product development', year: '2026', role: 'Collaborative project contribution',
-    image: asset('images/healthcare-workflow.png'), imageAlt: 'Illustrative hospital operations and workflow diagram', featured: true,
+    image: asset('images/covers/cover-healthcare.svg'), imageAlt: 'Illustrative hospital operations and workflow diagram', featured: true,
     summary: 'A web platform concept for a healthcare consulting practice, bringing service information, organizational structures, educational resources, and consultation pathways into a single digital experience.',
     challenge: 'Healthcare advisory services can involve complex organizational and operational topics. The platform concept organizes those topics into a clearer experience for prospective clients and healthcare stakeholders.',
     contribution: [
@@ -72,7 +72,7 @@ const projects: Project[] = [
   {
     id: 'amdocs', number: '03', title: 'amAIz & PN360', subtitle: 'Enterprise product interfaces for complex workflows.',
     category: 'Enterprise · UI/UX design', year: '2024 — 2025', role: 'UI/UX Designer · Contract via First Point Group',
-    image: asset('images/amdocs.jpg'), imageAlt: 'Selected interface work from the amAIz and PN360 portfolio spread',
+    image: asset('images/covers/cover-amdocs.svg'), imageAlt: 'Selected interface work from the amAIz and PN360 portfolio spread',
     summary: 'UI/UX design contributions for amAIz and PN360, two applications under development during the engagement at Amdocs.',
     challenge: 'The work involved translating product requirements into interfaces that make information and workflows easier to navigate in an enterprise product environment.',
     contribution: [
@@ -87,7 +87,7 @@ const projects: Project[] = [
   {
     id: 'baroe', number: '04', title: 'BAROE', subtitle: 'Bandung Road Optimized for Everyone.',
     category: 'Product design · Competition', year: '2024', role: 'Main UI/UX Designer',
-    image: asset('images/baroe.jpg'), imageAlt: 'BAROE public transportation mobile app interface concepts',
+    image: asset('images/covers/cover-baroe.svg'), imageAlt: 'BAROE public transportation mobile app interface concepts',
     summary: 'A business and application concept proposing a technology-enabled way to connect Bandung’s angkot transportation system with a more accessible digital experience.',
     challenge: 'Public transportation information can feel fragmented. BAROE explored how a unified digital touchpoint could help people discover routes, transport options, and trip information.',
     contribution: [
@@ -102,7 +102,7 @@ const projects: Project[] = [
   {
     id: 'mss-web', number: '05', title: 'MSS Corporate Website', subtitle: 'A clearer digital presence for a maritime services company.',
     category: 'Web · Interface design', year: '2024', role: 'Website UI Designer',
-    image: asset('images/mss-website.jpg'), imageAlt: 'PT Mitra Samudra Sejati corporate website interface concept',
+    image: asset('images/covers/cover-mss-web.svg'), imageAlt: 'PT Mitra Samudra Sejati corporate website interface concept',
     summary: 'A corporate website interface concept for PT Mitra Samudra Sejati, organizing company information, services, contact details, and project documentation.',
     challenge: 'The company needed a more structured digital presentation for its profile, service offering, and supporting information.',
     contribution: [
@@ -116,7 +116,7 @@ const projects: Project[] = [
   {
     id: 'weldmaster', number: '06', title: 'WeldMaster', subtitle: 'An interface concept for IoT-enabled factory automation.',
     category: 'UI/UX · Academic project', year: '2023 — 2024', role: 'UI Designer · Loop Team',
-    image: asset('images/weldmaster.jpg'), imageAlt: 'WeldMaster industrial automation mobile interface concept',
+    image: asset('images/covers/cover-weldmaster.svg'), imageAlt: 'WeldMaster industrial automation mobile interface concept',
     summary: 'A user interface concept for an IoT-based factory automation application, developed as part of a User Experience course assignment with Loop Team.',
     challenge: 'The concept explored how industrial automation tasks could be presented through a simple interface for users working with production equipment.',
     contribution: [
@@ -130,7 +130,7 @@ const projects: Project[] = [
   {
     id: 'hmit', number: '07', title: 'HMIT Profile Website', subtitle: 'A digital home for the Information Technology student association.',
     category: 'Web · Interface design', year: '2023 — 2024', role: 'Web Interface Designer',
-    image: asset('images/hmit-website.jpg'), imageAlt: 'HMIT student association profile website interface',
+    image: asset('images/covers/cover-hmit.svg'), imageAlt: 'HMIT student association profile website interface',
     summary: 'A website interface concept for HMIT, presenting the organization, its vision and mission, cabinet structure, and key information for visitors.',
     challenge: 'The organization needed a web presence that could communicate its identity and institutional information in a more approachable format.',
     contribution: [
@@ -144,7 +144,7 @@ const projects: Project[] = [
   {
     id: 'mss-social', number: '08', title: 'MSS Social Media', subtitle: 'Visual communication across company channels.',
     category: 'Graphic design · Content', year: '2024', role: 'Social media design contribution',
-    image: asset('images/mss-social.jpg'), imageAlt: 'Maritime company social media graphic design collection',
+    image: asset('images/covers/cover-mss-social.svg'), imageAlt: 'Maritime company social media graphic design collection',
     summary: 'A selection of social media and digital content designs created for PT Mitra Samudra Sejati, covering service highlights and company communications.',
     challenge: 'The content needed to communicate maritime services and company activities while remaining consistent with the company’s visual identity.',
     contribution: [
@@ -157,7 +157,7 @@ const projects: Project[] = [
     {
     id: 'postura', number: '09', title: 'Postura Pilates Studio', subtitle: 'Social media, content, and brand presence for a pilates studio.',
     category: 'Social media · Content & branding', year: 'Oct 2026 — Present', role: 'Social Media Specialist · Freelance',
-    image: asset('images/postura-placeholder.svg'), imageAlt: 'Postura Pilates Studio social media and content work',
+    image: asset('images/covers/cover-postura.svg'), imageAlt: 'Postura Pilates Studio social media and content work',
     summary: 'Ongoing freelance work as the social media specialist for Postura Pilates Studio, covering content strategy, production, community management, and branding across the studio’s Instagram presence.',
     challenge: 'A studio brand needs consistent, recognizable content and active community engagement to communicate its identity and services on social media.',
     contribution: [
