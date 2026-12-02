@@ -151,18 +151,22 @@ const projects: Project[] = [
     deliverables: ['Social media graphics', 'Content visuals', 'Campaign layout explorations'],
     tags: ['Adobe Illustrator', 'Canva', 'Visual communication']
   },
-  {
-    id: 'everest', number: '09', title: 'EVEREST 2023', subtitle: 'Sports event social media design.',
-    category: 'Graphic design · Event', year: '2023', role: 'Instagram Feed Designer',
-    image: asset('images/everest.jpg'), imageAlt: 'EVEREST 2023 sports competition social media visuals',
-    summary: 'A set of Instagram feed designs for EVEREST 2023, an HMIT sports competition.',
-    challenge: 'The event needed a recognizable social media visual system for teasers, schedules, posters, and winner announcements.',
+    {
+    id: 'postura', number: '09', title: 'Postura Pilates Studio', subtitle: 'Social media, content, and brand presence for a pilates studio.',
+    category: 'Social media · Content & branding', year: 'Oct 2026 — Present', role: 'Social Media Specialist · Freelance',
+    image: asset('images/postura-placeholder.svg'), imageAlt: 'Postura Pilates Studio social media and content work',
+    summary: 'Ongoing freelance work as the social media specialist for Postura Pilates Studio, covering content strategy, production, community management, and branding across the studio’s Instagram presence.',
+    challenge: 'A studio brand needs consistent, recognizable content and active community engagement to communicate its identity and services on social media.',
     contribution: [
-      'Designed event teasers, posters, schedules, and winner announcement visuals.',
-      'Developed sports-themed graphics to maintain a consistent event identity across posts.'
+      'Planned and managed the content calendar, content plan, and posting schedule.',
+      'Produced feed and reels content end-to-end, covering photography, videography, and editing.',
+      'Wrote captions and handled copywriting to keep the studio’s voice consistent.',
+      'Managed community interactions and direct messages, and ran Meta/Instagram ads.',
+      'Prepared monthly insight reports and shaped brand direction as the studio’s branding specialist.'
     ],
-    deliverables: ['Instagram feed designs', 'Event posters', 'Schedule graphics'],
-    tags: ['Adobe Illustrator', 'Canva', 'Event design']
+    deliverables: ['Feed & reels content', 'Caption copywriting', 'Content calendar', 'Photo & video production', 'Meta/IG Ads', 'Monthly insight reports', 'Brand direction'],
+    notes: 'Ongoing freelance engagement. Performance results are not included in this presentation.',
+    tags: ['Social media', 'Content production', 'Branding', 'Canva', 'CapCut', 'Adobe Illustrator', 'Instagram Insights']
   }
 ];
 
@@ -188,7 +192,7 @@ function App() {
     if (filter === 'All') return true;
     if (filter === 'AI & Development') return ['tsugi', 'healthcare'].includes(p.id);
     if (filter === 'UI/UX') return ['amdocs', 'baroe', 'mss-web', 'weldmaster', 'hmit'].includes(p.id);
-    return ['mss-social', 'everest'].includes(p.id);
+    return ['mss-social', 'postura'].includes(p.id);
   }), [filter]);
 
   useEffect(() => {
