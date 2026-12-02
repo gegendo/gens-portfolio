@@ -19,6 +19,9 @@ const projectLinks: Record<string, { label: string; href: string }[]> = {
     tsugi: [
     { label: 'Try live demo', href: 'https://gegendo.github.io/tsugi-demo/' },
   ],
+    healthcare: [
+    { label: 'Try live demo', href: 'https://gegendo.github.io/healthcare-demo/' },
+  ],
   postura: [
     { label: 'Instagram @posturastudio.id', href: 'https://www.instagram.com/posturastudio.id/' },
   ],
