@@ -16,8 +16,11 @@ type Project = {
 const asset = (file: string) => `${import.meta.env.BASE_URL}${file}`;
 
 const projectLinks: Record<string, { label: string; href: string }[]> = {
-  tsugi: [
+    tsugi: [
     { label: 'Try live demo', href: 'https://gegendo.github.io/tsugi-demo/' },
+  ],
+  postura: [
+    { label: 'Instagram @posturastudio.id', href: 'https://www.instagram.com/posturastudio.id/' },
   ],
   amdocs: [
     { label: 'Telco Sense prototype', href: 'https://www.figma.com/proto/aEryV9QkzyBHpQkDXsRjBD/TELCO-SENSE-%7C-AMDOCS?node-id=2301-1432&p=f&t=gw2d0MX5K601Wjjt-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2301%3A1432' },
