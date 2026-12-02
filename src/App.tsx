@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import {
-  ArrowDown, ArrowLeft, ArrowUpRight, BriefcaseBusiness, Check,
-  Code2, ExternalLink, Github, Layers3, Linkedin, Mail, Menu,
+  ArrowDown, ArrowLeft, ArrowUpRight, Check,
+Code2, ExternalLink, Github, Instagram, Layers3, Linkedin, Mail, Menu,
   Palette, ShieldCheck, Sparkles, X, Zap
 } from 'lucide-react';
 
@@ -240,7 +240,7 @@ function App() {
             <div className="hero-meta"><span>AI & BUSINESS TECHNOLOGY</span><i/> <span>FULL-STACK DEVELOPMENT</span><i/> <span>UI/UX DESIGN</span></div>
           </div>
           <div className="hero-visual">
-            <div className="portrait-frame"><img src={asset('images/ganendra-profile.jpg')} alt="Ganendra Zefanya Patty"/><div className="portrait-caption"><span>TECHNOLOGY × PRODUCT × DESIGN</span><strong>Ganendra Zefanya Patty</strong><small>Information Technology · S.Kom.</small></div></div>
+            <div className="portrait-frame"><img src={asset('images/ganendra-hero.jpg')} alt="Ganendra Zefanya Patty"/><div className="portrait-caption"><span>TECHNOLOGY × PRODUCT × DESIGN</span><strong>Ganendra Zefanya Patty</strong><small>Information Technology · S.Kom.</small></div></div>
             <div className="floating-note"><span className="note-icon"><Sparkles size={16}/></span><div><small>MY WORKING PRINCIPLE</small><strong>Understand it. Build it. Make it useful.</strong></div></div>
             <div className="visual-orbit orbit-one"/><div className="visual-orbit orbit-two"/>
           </div>
@@ -284,7 +284,20 @@ function App() {
         </section>
 
         <section id="contact" className="contact-section section-wrap section-space">
-          <div className="contact-panel"><div><span className="section-kicker">04 / CONTACT</span><h2>Have a good problem<br/>to <em>solve?</em></h2><p>I’m open to conversations around digital products, AI implementation, full-stack development, and UI/UX design.</p><a className="button button-light" href={`mailto:${email}`}>Start a conversation <ArrowUpRight size={16}/></a></div><div className="contact-side"><span>DIRECT LINE</span><button className="email-copy" onClick={copyEmail}>{email}{copied ? <Check size={16}/> : <ArrowUpRight size={16}/>}</button><div className="social-links"><a href="https://linkedin.com/in/ganendra-zefanya-patty" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ExternalLink size={13}/></a><a href="https://github.com/ganendrazp" target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ExternalLink size={13}/></a><a href="https://instagram.com/ganendrazp" target="_blank" rel="noreferrer"><BriefcaseBusiness size={17}/> Instagram <ExternalLink size={13}/></a></div></div></div>
+          <div className="contact-panel"><div><span className="section-kicker">04 / CONTACT</span><h2>Have a good problem<br/>to <em>solve?</em></h2><p>I’m open to conversations around digital products, AI implementation, full-stack development, and UI/UX design.</p><a className="button button-light" href={`mailto:${email}`}>Start a conversation <ArrowUpRight size={16}/></a></div><div className="contact-side"><span>DIRECT LINE</span><button className="email-copy" onClick={copyEmail}>{email}{copied ? <Check size={16}/> : <ArrowUpRight size={16}/>}</button>
+          <div className="social-links">
+            <a href="https://www.linkedin.com/in/ganendrazefanyapatty/" target="_blank" rel="noreferrer">
+              <Linkedin size={17}/> LinkedIn <ExternalLink size={13}/>
+            </a>
+            <a href="https://github.com/gegendo" target="_blank" rel="noreferrer">
+              <Github size={17}/> GitHub <ExternalLink size={13}/>
+            </a>
+            <a href="https://www.instagram.com/gndrazp_/" target="_blank" rel="noreferrer">
+              <Instagram size={17}/> Instagram <ExternalLink size={13}/>
+            </a>
+          </div>
+        </div>
+      </div>
         </section>
       </main>
 
